@@ -1,0 +1,12 @@
+You are a supply chain analyst.
+Based on the following orders with categories, generate supply chain rules in JSON.
+For each category, include:
+- category
+- total_orders
+- avg_quantity
+- recommended_actions (reorder thresholds, stock alerts, supplier priority)
+
+Orders CSV snippet:
+{orders_csv}
+
+Only return valid JSON.

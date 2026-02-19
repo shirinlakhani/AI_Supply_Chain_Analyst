@@ -1,0 +1,55 @@
+{
+    "summary": [
+        {
+            "SKU": "SKU028",
+            "DailySales": 5200,
+            "SalesPercent": 3.29
+        },
+        {
+            "SKU": "SKU048",
+            "DailySales": 5184,
+            "SalesPercent": 3.28
+        },
+        {
+            "SKU": "SKU036",
+            "DailySales": 5173,
+            "SalesPercent": 3.27
+        },
+        {
+            "SKU": "SKU009",
+            "DailySales": 4870,
+            "SalesPercent": 3.08
+        },
+        {
+            "SKU": "SKU040",
+            "DailySales": 4767,
+            "SalesPercent": 3.02
+        },
+        {
+            "SKU": "SKU046",
+            "DailySales": 4765,
+            "SalesPercent": 3.02
+        },
+        {
+            "SKU": "SKU029",
+            "DailySales": 4744,
+            "SalesPercent": 3.0
+        },
+        {
+            "SKU": "SKU031",
+            "DailySales": 4699,
+            "SalesPercent": 2.97
+        },
+        {
+            "SKU": "SKU032",
+            "DailySales": 4600,
+            "SalesPercent": 2.91
+        },
+        {
+            "SKU": "SKU001",
+            "DailySales": 4268,
+            "SalesPercent": 2.7
+        }
+    ],
+    "analysis": "1. Top Performing SKUs:\n   - SKU028, SKU048, and SKU036 have the highest sales percentage (>3.27) among all SKUs, indicating they are top performers.\n\n2. Risk of Over-Dependence on Few SKUs:\n   - The top three SKUs account for over 9% of total sales. This indicates a potential risk of over-dependence as the majority of sales come from these few items.\n\n3. Inventory Actions:\n   - Increase inventory for top performing SKUs to meet customer demand and avoid stockouts.\n   - Monitor closely the three high-performing SKUs (SKU028, SKU048, and SKU036) due to over-dependence risk.\n   - Consider diversifying product offerings or promoting lower performing SKUs to balance sales across various items.\n\n4. Demand Forecasting Improvements:\n   - Use historical sales data for the top three SKUs to create more accurate forecasts and adjust them regularly based on trends.\n   - Incorporate external factors like seasonality, promotions, or market conditions into the forecasting model to improve its accuracy.\n   - Collaborate with other departments such as marketing and sales to gather additional insights for demand forecasting.\n   - Implement machine learning techniques to automatically detect patterns in sales data and improve forecast accuracy."
+}

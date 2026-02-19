@@ -1,0 +1,31 @@
+CustomerID,Region,CustomerType
+C001,Minnesota,Wholesale
+C002,Wyoming,Retail
+C003,Oregon,Wholesale
+C004,North Carolina,Retail
+C005,Illinois,Wholesale
+C006,Idaho,Wholesale
+C007,Nevada,Wholesale
+C008,New Jersey,Retail
+C009,Alaska,Retail
+C010,Idaho,Wholesale
+C011,South Carolina,Wholesale
+C012,Montana,Retail
+C013,Connecticut,Retail
+C014,Arkansas,Wholesale
+C015,Delaware,Retail
+C016,South Dakota,Wholesale
+C017,Idaho,Retail
+C018,Arizona,Wholesale
+C019,Iowa,Wholesale
+C020,Pennsylvania,Retail
+C021,Indiana,Retail
+C022,Oregon,Retail
+C023,Kansas,Retail
+C024,Ohio,Retail
+C025,New Mexico,Wholesale
+C026,Maryland,Retail
+C027,South Carolina,Wholesale
+C028,New York,Retail
+C029,Georgia,Retail
+C030,Maine,Wholesale

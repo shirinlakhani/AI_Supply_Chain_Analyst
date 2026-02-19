@@ -1,0 +1,15 @@
+You are a supply chain expert.
+Step by step, analyze each order and assign a category:
+- supplier_delay: delivery exceeds lead time
+- overstock: quantity > stock on hand
+- demand_spike: quantity > 2 * AvgDailySales
+- normal: otherwise
+
+For each order:
+1. Explain reasoning briefly
+2. Assign category
+
+Return CSV with columns: OrderID, CategoryLabel (no extra text)
+
+Orders CSV snippet:
+{orders_csv}

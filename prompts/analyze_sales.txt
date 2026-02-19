@@ -1,0 +1,15 @@
+You are a supply chain analyst.
+Analyze the following orders and sales data.
+Return JSON with keys:
+- total_orders
+- total_sales (sum of Quantity)
+- orders_by_category
+- top_customers (top 10 by number of orders)
+
+Orders CSV snippet:
+{orders_csv}
+
+Sales CSV snippet:
+{sales_csv}
+
+Only return valid JSON.

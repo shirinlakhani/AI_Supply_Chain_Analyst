@@ -1,0 +1,14 @@
+1. Top Performing SKUs:
+   - SKU028, SKU048, and SKU036 have the highest sales percentage at 3.29%, 3.28%, and 3.27% respectively.
+
+2. Risk of Over-Dependence:
+   - The top three SKUs account for approximately 10% of total sales, indicating a moderate risk of over-dependence. It's advisable to monitor the performance of other SKUs as well.
+
+3. Inventory Actions:
+   - Maintain adequate inventory levels for top performing SKUs (SKU028, SKU048, and SKU036) to meet demand and prevent stockouts.
+   - Review inventory levels for underperforming SKUs (lower sales percentage) and consider adjusting order quantities or discontinuing if they contribute little to total sales.
+
+4. Demand Forecasting Improvements:
+   - Implement a more sophisticated demand forecasting model that takes into account historical sales data, seasonality, promotions, and market trends for each SKU.
+   - Collaborate with sales, marketing, and customer service teams to gather insights on potential upcoming demand fluctuations and incorporate this information into the demand forecast.
+   - Regularly review and update demand forecasts to ensure accuracy and account for any changes in consumer preferences or market conditions.

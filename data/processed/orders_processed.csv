@@ -1,0 +1,201 @@
+OrderID,SKU,CustomerID,OrderDate,Quantity,ShippingMode,DeliveryDate,DeliveryStatus,Category,LeadTimeDays,Region,CustomerType
+O0001,SKU024,C029,2025-08-31,12,Air,2025-09-03,OnTime,Clothing,3,Georgia,Retail
+O0002,SKU044,C008,2026-02-07,4,Ground,2026-02-19,Late,Electronics,10,New Jersey,Retail
+O0003,SKU050,C018,2025-12-03,20,Sea,2025-12-11,Late,Home,7,Arizona,Wholesale
+O0004,SKU010,C030,2025-10-20,6,Air,2025-10-22,OnTime,Electronics,2,Maine,Wholesale
+O0005,SKU027,C001,2025-10-05,11,Ground,2025-10-15,OnTime,Toys,10,Minnesota,Wholesale
+O0006,SKU043,C028,2025-10-23,9,Air,2025-10-25,OnTime,Clothing,2,New York,Retail
+O0007,SKU045,C004,2025-11-26,2,Ground,2025-11-27,OnTime,Electronics,1,North Carolina,Retail
+O0008,SKU015,C007,2025-12-16,12,Ground,2025-12-28,Late,Home,11,Nevada,Wholesale
+O0009,SKU015,C008,2025-08-27,7,Ground,2025-09-07,OnTime,Home,11,New Jersey,Retail
+O0010,SKU022,C009,2025-09-07,9,Ground,2025-09-20,Late,Home,12,Alaska,Retail
+O0011,SKU042,C017,2025-12-01,18,Ground,2025-12-09,OnTime,Clothing,8,Idaho,Retail
+O0012,SKU002,C004,2025-10-26,6,Sea,2025-11-09,Late,Home,12,North Carolina,Retail
+O0013,SKU017,C002,2025-09-17,20,Ground,2025-09-29,Late,Home,11,Wyoming,Retail
+O0014,SKU023,C024,2025-11-09,14,Sea,2025-11-16,OnTime,Toys,7,Ohio,Retail
+O0015,SKU033,C004,2025-11-27,19,Air,2025-12-07,OnTime,Grocery,10,North Carolina,Retail
+O0016,SKU017,C002,2025-12-10,1,Sea,2025-12-21,OnTime,Home,11,Wyoming,Retail
+O0017,SKU035,C022,2026-02-08,7,Ground,2026-02-09,OnTime,Electronics,1,Oregon,Retail
+O0018,SKU028,C003,2026-02-07,11,Sea,2026-02-21,OnTime,Toys,14,Oregon,Wholesale
+O0019,SKU021,C022,2025-09-21,10,Sea,2025-10-02,OnTime,Home,11,Oregon,Retail
+O0020,SKU020,C022,2025-12-03,11,Ground,2025-12-13,OnTime,Grocery,10,Oregon,Retail
+O0021,SKU045,C010,2026-01-09,5,Air,2026-01-10,OnTime,Electronics,1,Idaho,Wholesale
+O0022,SKU027,C022,2025-11-26,6,Sea,2025-12-06,OnTime,Toys,10,Oregon,Retail
+O0023,SKU037,C010,2025-12-02,18,Air,2025-12-12,OnTime,Home,10,Idaho,Wholesale
+O0024,SKU020,C010,2025-10-13,14,Sea,2025-10-23,OnTime,Grocery,10,Idaho,Wholesale
+O0025,SKU039,C021,2025-11-11,15,Ground,2025-11-20,OnTime,Home,9,Indiana,Retail
+O0026,SKU029,C022,2025-10-14,17,Ground,2025-10-28,Late,Electronics,13,Oregon,Retail
+O0027,SKU048,C006,2026-02-05,3,Ground,2026-02-15,OnTime,Home,10,Idaho,Wholesale
+O0028,SKU033,C022,2026-01-30,20,Ground,2026-02-09,OnTime,Grocery,10,Oregon,Retail
+O0029,SKU006,C027,2025-10-20,10,Air,2025-11-02,OnTime,Home,13,South Carolina,Wholesale
+O0030,SKU013,C005,2025-08-27,2,Air,2025-08-29,OnTime,Home,2,Illinois,Wholesale
+O0031,SKU031,C020,2025-09-08,15,Ground,2025-09-13,OnTime,Electronics,5,Pennsylvania,Retail
+O0032,SKU041,C019,2025-10-09,13,Ground,2025-10-13,OnTime,Toys,4,Iowa,Wholesale
+O0033,SKU026,C008,2025-09-27,1,Air,2025-10-08,OnTime,Home,11,New Jersey,Retail
+O0034,SKU050,C014,2025-10-16,6,Sea,2025-10-25,Late,Home,7,Arkansas,Wholesale
+O0035,SKU034,C015,2025-09-02,18,Air,2025-09-13,Late,Home,9,Delaware,Retail
+O0036,SKU008,C015,2025-09-24,15,Sea,2025-09-27,Late,Home,2,Delaware,Retail
+O0037,SKU034,C018,2026-01-20,11,Ground,2026-01-29,OnTime,Home,9,Arizona,Wholesale
+O0038,SKU040,C027,2025-12-28,14,Sea,2026-01-04,OnTime,Grocery,7,South Carolina,Wholesale
+O0039,SKU029,C029,2025-09-30,16,Ground,2025-10-13,OnTime,Electronics,13,Georgia,Retail
+O0040,SKU017,C025,2025-10-23,9,Sea,2025-11-03,OnTime,Home,11,New Mexico,Wholesale
+O0041,SKU032,C021,2025-10-21,9,Ground,2025-11-04,OnTime,Home,14,Indiana,Retail
+O0042,SKU005,C023,2025-11-02,8,Ground,2025-11-11,OnTime,Home,9,Kansas,Retail
+O0043,SKU022,C011,2026-01-06,3,Air,2026-01-18,OnTime,Home,12,South Carolina,Wholesale
+O0044,SKU010,C008,2025-11-27,5,Sea,2025-12-01,Late,Electronics,2,New Jersey,Retail
+O0045,SKU014,C003,2025-12-05,14,Ground,2025-12-16,OnTime,Electronics,11,Oregon,Wholesale
+O0046,SKU035,C015,2025-12-05,2,Air,2025-12-06,OnTime,Electronics,1,Delaware,Retail
+O0047,SKU027,C013,2026-01-17,1,Sea,2026-01-27,OnTime,Toys,10,Connecticut,Retail
+O0048,SKU025,C016,2025-08-22,12,Ground,2025-09-05,OnTime,Clothing,14,South Dakota,Wholesale
+O0049,SKU049,C013,2025-12-06,18,Sea,2025-12-19,OnTime,Clothing,13,Connecticut,Retail
+O0050,SKU048,C018,2026-01-22,8,Ground,2026-02-01,OnTime,Home,10,Arizona,Wholesale
+O0051,SKU015,C009,2025-12-10,16,Air,2025-12-23,Late,Home,11,Alaska,Retail
+O0052,SKU025,C011,2026-02-08,13,Sea,2026-02-23,Late,Clothing,14,South Carolina,Wholesale
+O0053,SKU011,C027,2025-12-18,5,Sea,2025-12-31,Late,Electronics,11,South Carolina,Wholesale
+O0054,SKU035,C001,2025-11-29,19,Sea,2025-12-01,Late,Electronics,1,Minnesota,Wholesale
+O0055,SKU043,C001,2025-09-11,14,Air,2025-09-13,OnTime,Clothing,2,Minnesota,Wholesale
+O0056,SKU030,C006,2025-09-02,9,Ground,2025-09-07,Late,Grocery,3,Idaho,Wholesale
+O0057,SKU021,C007,2025-12-15,11,Ground,2025-12-26,OnTime,Home,11,Nevada,Wholesale
+O0058,SKU049,C029,2025-11-26,9,Ground,2025-12-09,OnTime,Clothing,13,Georgia,Retail
+O0059,SKU017,C027,2025-09-10,16,Air,2025-09-21,OnTime,Home,11,South Carolina,Wholesale
+O0060,SKU048,C018,2025-09-03,12,Air,2025-09-13,OnTime,Home,10,Arizona,Wholesale
+O0061,SKU042,C003,2026-02-03,2,Air,2026-02-11,OnTime,Clothing,8,Oregon,Wholesale
+O0062,SKU016,C007,2025-08-26,20,Air,2025-09-04,OnTime,Electronics,9,Nevada,Wholesale
+O0063,SKU016,C005,2025-12-20,4,Sea,2025-12-30,Late,Electronics,9,Illinois,Wholesale
+O0064,SKU014,C015,2026-02-16,9,Ground,2026-02-27,OnTime,Electronics,11,Delaware,Retail
+O0065,SKU011,C020,2026-01-23,4,Air,2026-02-03,OnTime,Electronics,11,Pennsylvania,Retail
+O0066,SKU020,C004,2026-01-16,1,Ground,2026-01-26,OnTime,Grocery,10,North Carolina,Retail
+O0067,SKU037,C022,2025-11-25,13,Sea,2025-12-05,OnTime,Home,10,Oregon,Retail
+O0068,SKU013,C003,2026-01-19,8,Air,2026-01-22,Late,Home,2,Oregon,Wholesale
+O0069,SKU045,C025,2025-11-06,20,Air,2025-11-07,OnTime,Electronics,1,New Mexico,Wholesale
+O0070,SKU037,C026,2025-08-31,12,Sea,2025-09-13,Late,Home,10,Maryland,Retail
+O0071,SKU028,C022,2025-11-23,3,Sea,2025-12-08,Late,Toys,14,Oregon,Retail
+O0072,SKU042,C011,2025-08-24,14,Ground,2025-09-01,OnTime,Clothing,8,South Carolina,Wholesale
+O0073,SKU007,C014,2025-11-21,15,Sea,2025-11-26,OnTime,Home,5,Arkansas,Wholesale
+O0074,SKU010,C014,2025-10-05,17,Sea,2025-10-08,Late,Electronics,2,Arkansas,Wholesale
+O0075,SKU018,C020,2026-01-05,16,Ground,2026-01-19,Late,Home,13,Pennsylvania,Retail
+O0076,SKU028,C027,2026-01-19,9,Ground,2026-02-03,Late,Toys,14,South Carolina,Wholesale
+O0077,SKU016,C027,2025-09-12,9,Ground,2025-09-22,Late,Electronics,9,South Carolina,Wholesale
+O0078,SKU016,C025,2025-12-17,19,Sea,2025-12-26,OnTime,Electronics,9,New Mexico,Wholesale
+O0079,SKU043,C013,2025-11-15,1,Ground,2025-11-17,OnTime,Clothing,2,Connecticut,Retail
+O0080,SKU021,C006,2025-12-23,7,Ground,2026-01-03,OnTime,Home,11,Idaho,Wholesale
+O0081,SKU017,C011,2025-10-31,20,Sea,2025-11-12,Late,Home,11,South Carolina,Wholesale
+O0082,SKU018,C018,2025-08-23,17,Air,2025-09-05,OnTime,Home,13,Arizona,Wholesale
+O0083,SKU006,C008,2025-12-03,16,Sea,2025-12-16,OnTime,Home,13,New Jersey,Retail
+O0084,SKU049,C008,2026-02-13,16,Sea,2026-02-26,OnTime,Clothing,13,New Jersey,Retail
+O0085,SKU046,C016,2025-12-13,1,Air,2025-12-15,OnTime,Electronics,2,South Dakota,Wholesale
+O0086,SKU019,C008,2025-12-02,8,Ground,2025-12-08,OnTime,Home,6,New Jersey,Retail
+O0087,SKU043,C019,2025-11-23,16,Sea,2025-11-26,Late,Clothing,2,Iowa,Wholesale
+O0088,SKU034,C012,2025-12-07,18,Ground,2025-12-16,OnTime,Home,9,Montana,Retail
+O0089,SKU023,C023,2025-12-15,9,Ground,2025-12-23,Late,Toys,7,Kansas,Retail
+O0090,SKU017,C008,2025-09-20,7,Ground,2025-10-01,OnTime,Home,11,New Jersey,Retail
+O0091,SKU008,C024,2026-01-05,6,Air,2026-01-07,OnTime,Home,2,Ohio,Retail
+O0092,SKU014,C024,2025-12-22,9,Sea,2026-01-03,Late,Electronics,11,Ohio,Retail
+O0093,SKU038,C025,2026-01-02,20,Ground,2026-01-05,Late,Electronics,2,New Mexico,Wholesale
+O0094,SKU007,C027,2025-10-09,10,Air,2025-10-14,OnTime,Home,5,South Carolina,Wholesale
+O0095,SKU024,C006,2025-11-06,1,Sea,2025-11-10,Late,Clothing,3,Idaho,Wholesale
+O0096,SKU035,C005,2025-10-30,2,Air,2025-10-31,OnTime,Electronics,1,Illinois,Wholesale
+O0097,SKU036,C010,2026-02-15,5,Sea,2026-02-28,OnTime,Grocery,13,Idaho,Wholesale
+O0098,SKU049,C016,2025-09-16,1,Sea,2025-09-29,OnTime,Clothing,13,South Dakota,Wholesale
+O0099,SKU019,C016,2025-12-21,15,Ground,2025-12-27,OnTime,Home,6,South Dakota,Wholesale
+O0100,SKU012,C002,2025-10-24,16,Air,2025-10-26,OnTime,Grocery,2,Wyoming,Retail
+O0101,SKU005,C013,2025-12-24,3,Sea,2026-01-02,OnTime,Home,9,Connecticut,Retail
+O0102,SKU041,C022,2025-09-03,5,Air,2025-09-07,OnTime,Toys,4,Oregon,Retail
+O0103,SKU037,C010,2025-09-11,8,Air,2025-09-21,OnTime,Home,10,Idaho,Wholesale
+O0104,SKU036,C025,2025-12-05,20,Sea,2025-12-18,OnTime,Grocery,13,New Mexico,Wholesale
+O0105,SKU040,C008,2026-01-01,13,Ground,2026-01-10,Late,Grocery,7,New Jersey,Retail
+O0106,SKU029,C010,2026-01-18,14,Ground,2026-01-31,OnTime,Electronics,13,Idaho,Wholesale
+O0107,SKU037,C020,2025-09-05,20,Sea,2025-09-15,OnTime,Home,10,Pennsylvania,Retail
+O0108,SKU007,C025,2025-10-13,7,Ground,2025-10-19,Late,Home,5,New Mexico,Wholesale
+O0109,SKU043,C003,2025-09-30,8,Air,2025-10-02,OnTime,Clothing,2,Oregon,Wholesale
+O0110,SKU036,C003,2025-09-30,1,Ground,2025-10-13,OnTime,Grocery,13,Oregon,Wholesale
+O0111,SKU029,C023,2026-01-20,16,Ground,2026-02-02,OnTime,Electronics,13,Kansas,Retail
+O0112,SKU003,C008,2025-11-02,10,Sea,2025-11-03,OnTime,Electronics,1,New Jersey,Retail
+O0113,SKU030,C003,2026-02-12,8,Ground,2026-02-17,Late,Grocery,3,Oregon,Wholesale
+O0114,SKU041,C019,2026-02-06,7,Ground,2026-02-11,Late,Toys,4,Iowa,Wholesale
+O0115,SKU008,C018,2025-10-17,5,Ground,2025-10-19,OnTime,Home,2,Arizona,Wholesale
+O0116,SKU010,C003,2025-09-05,6,Ground,2025-09-08,Late,Electronics,2,Oregon,Wholesale
+O0117,SKU039,C024,2026-01-13,10,Ground,2026-01-23,Late,Home,9,Ohio,Retail
+O0118,SKU008,C015,2026-02-13,10,Sea,2026-02-15,OnTime,Home,2,Delaware,Retail
+O0119,SKU026,C009,2025-12-27,18,Ground,2026-01-08,Late,Home,11,Alaska,Retail
+O0120,SKU029,C003,2026-01-21,2,Ground,2026-02-03,OnTime,Electronics,13,Oregon,Wholesale
+O0121,SKU048,C011,2026-01-22,9,Air,2026-02-02,Late,Home,10,South Carolina,Wholesale
+O0122,SKU006,C008,2026-02-09,19,Sea,2026-02-23,Late,Home,13,New Jersey,Retail
+O0123,SKU002,C025,2026-02-09,9,Sea,2026-02-21,OnTime,Home,12,New Mexico,Wholesale
+O0124,SKU003,C025,2025-10-04,16,Sea,2025-10-05,OnTime,Electronics,1,New Mexico,Wholesale
+O0125,SKU042,C015,2025-10-31,6,Sea,2025-11-08,OnTime,Clothing,8,Delaware,Retail
+O0126,SKU028,C021,2025-12-24,3,Ground,2026-01-07,OnTime,Toys,14,Indiana,Retail
+O0127,SKU023,C014,2025-11-14,11,Sea,2025-11-22,Late,Toys,7,Arkansas,Wholesale
+O0128,SKU007,C028,2025-10-01,11,Ground,2025-10-07,Late,Home,5,New York,Retail
+O0129,SKU045,C016,2025-11-02,13,Sea,2025-11-03,OnTime,Electronics,1,South Dakota,Wholesale
+O0130,SKU003,C015,2025-09-12,11,Ground,2025-09-13,OnTime,Electronics,1,Delaware,Retail
+O0131,SKU021,C004,2025-12-02,17,Air,2025-12-13,OnTime,Home,11,North Carolina,Retail
+O0132,SKU043,C028,2026-01-06,15,Ground,2026-01-08,OnTime,Clothing,2,New York,Retail
+O0133,SKU004,C007,2025-12-31,12,Sea,2026-01-01,OnTime,Home,1,Nevada,Wholesale
+O0134,SKU049,C016,2026-01-28,15,Air,2026-02-10,OnTime,Clothing,13,South Dakota,Wholesale
+O0135,SKU014,C009,2026-01-08,5,Ground,2026-01-21,Late,Electronics,11,Alaska,Retail
+O0136,SKU029,C029,2026-02-15,16,Air,2026-02-28,OnTime,Electronics,13,Georgia,Retail
+O0137,SKU002,C021,2026-01-23,8,Sea,2026-02-04,OnTime,Home,12,Indiana,Retail
+O0138,SKU011,C010,2026-01-09,1,Sea,2026-01-21,Late,Electronics,11,Idaho,Wholesale
+O0139,SKU027,C003,2025-10-17,4,Ground,2025-10-27,OnTime,Toys,10,Oregon,Wholesale
+O0140,SKU008,C021,2025-09-29,16,Sea,2025-10-03,Late,Home,2,Indiana,Retail
+O0141,SKU019,C017,2026-02-17,9,Ground,2026-02-25,Late,Home,6,Idaho,Retail
+O0142,SKU031,C016,2025-10-22,15,Sea,2025-10-27,OnTime,Electronics,5,South Dakota,Wholesale
+O0143,SKU010,C013,2025-10-08,20,Sea,2025-10-10,OnTime,Electronics,2,Connecticut,Retail
+O0144,SKU048,C029,2025-09-24,3,Ground,2025-10-04,OnTime,Home,10,Georgia,Retail
+O0145,SKU050,C026,2025-12-05,11,Sea,2025-12-12,OnTime,Home,7,Maryland,Retail
+O0146,SKU018,C027,2025-08-21,10,Sea,2025-09-03,OnTime,Home,13,South Carolina,Wholesale
+O0147,SKU020,C027,2026-01-18,19,Sea,2026-01-28,OnTime,Grocery,10,South Carolina,Wholesale
+O0148,SKU032,C028,2025-09-28,15,Sea,2025-10-12,OnTime,Home,14,New York,Retail
+O0149,SKU031,C012,2025-11-14,18,Sea,2025-11-19,OnTime,Electronics,5,Montana,Retail
+O0150,SKU025,C015,2025-11-11,7,Sea,2025-11-25,OnTime,Clothing,14,Delaware,Retail
+O0151,SKU016,C019,2025-11-27,8,Ground,2025-12-08,Late,Electronics,9,Iowa,Wholesale
+O0152,SKU003,C011,2025-12-20,13,Ground,2025-12-21,OnTime,Electronics,1,South Carolina,Wholesale
+O0153,SKU043,C026,2026-02-03,5,Ground,2026-02-05,OnTime,Clothing,2,Maryland,Retail
+O0154,SKU003,C005,2025-12-27,19,Ground,2025-12-28,OnTime,Electronics,1,Illinois,Wholesale
+O0155,SKU007,C028,2025-12-11,4,Sea,2025-12-19,Late,Home,5,New York,Retail
+O0156,SKU030,C001,2025-09-26,14,Sea,2025-09-29,OnTime,Grocery,3,Minnesota,Wholesale
+O0157,SKU010,C003,2025-12-19,9,Ground,2025-12-21,OnTime,Electronics,2,Oregon,Wholesale
+O0158,SKU040,C023,2025-11-30,3,Ground,2025-12-08,Late,Grocery,7,Kansas,Retail
+O0159,SKU044,C028,2026-01-04,13,Ground,2026-01-14,OnTime,Electronics,10,New York,Retail
+O0160,SKU041,C023,2025-12-23,18,Air,2025-12-28,Late,Toys,4,Kansas,Retail
+O0161,SKU040,C003,2025-10-20,10,Air,2025-10-27,OnTime,Grocery,7,Oregon,Wholesale
+O0162,SKU048,C003,2025-12-10,4,Sea,2025-12-20,OnTime,Home,10,Oregon,Wholesale
+O0163,SKU046,C028,2025-09-15,15,Air,2025-09-17,OnTime,Electronics,2,New York,Retail
+O0164,SKU045,C010,2025-08-28,2,Ground,2025-08-29,OnTime,Electronics,1,Idaho,Wholesale
+O0165,SKU004,C010,2025-11-20,12,Ground,2025-11-21,OnTime,Home,1,Idaho,Wholesale
+O0166,SKU010,C008,2026-01-03,14,Sea,2026-01-06,Late,Electronics,2,New Jersey,Retail
+O0167,SKU044,C026,2025-10-06,6,Air,2025-10-16,OnTime,Electronics,10,Maryland,Retail
+O0168,SKU006,C020,2025-11-26,20,Sea,2025-12-09,OnTime,Home,13,Pennsylvania,Retail
+O0169,SKU016,C016,2026-01-17,5,Air,2026-01-26,OnTime,Electronics,9,South Dakota,Wholesale
+O0170,SKU030,C021,2025-10-25,15,Ground,2025-10-28,OnTime,Grocery,3,Indiana,Retail
+O0171,SKU043,C001,2025-12-18,10,Sea,2025-12-20,OnTime,Clothing,2,Minnesota,Wholesale
+O0172,SKU035,C006,2025-09-08,15,Ground,2025-09-09,OnTime,Electronics,1,Idaho,Wholesale
+O0173,SKU038,C010,2026-01-31,14,Sea,2026-02-02,OnTime,Electronics,2,Idaho,Wholesale
+O0174,SKU017,C015,2025-11-06,7,Ground,2025-11-17,OnTime,Home,11,Delaware,Retail
+O0175,SKU031,C004,2025-10-20,13,Sea,2025-10-25,OnTime,Electronics,5,North Carolina,Retail
+O0176,SKU023,C019,2025-11-04,10,Air,2025-11-11,OnTime,Toys,7,Iowa,Wholesale
+O0177,SKU043,C013,2025-10-30,1,Sea,2025-11-01,OnTime,Clothing,2,Connecticut,Retail
+O0178,SKU044,C025,2025-09-02,20,Sea,2025-09-12,OnTime,Electronics,10,New Mexico,Wholesale
+O0179,SKU032,C027,2025-11-02,8,Sea,2025-11-18,Late,Home,14,South Carolina,Wholesale
+O0180,SKU023,C008,2026-01-30,7,Sea,2026-02-06,OnTime,Toys,7,New Jersey,Retail
+O0181,SKU017,C022,2026-02-05,5,Sea,2026-02-16,OnTime,Home,11,Oregon,Retail
+O0182,SKU007,C029,2026-01-28,2,Ground,2026-02-02,OnTime,Home,5,Georgia,Retail
+O0183,SKU029,C002,2026-01-16,12,Sea,2026-01-31,Late,Electronics,13,Wyoming,Retail
+O0184,SKU009,C003,2025-11-04,11,Sea,2025-11-15,Late,Electronics,10,Oregon,Wholesale
+O0185,SKU027,C006,2025-10-11,5,Sea,2025-10-21,OnTime,Toys,10,Idaho,Wholesale
+O0186,SKU024,C017,2025-12-27,9,Air,2025-12-30,OnTime,Clothing,3,Idaho,Retail
+O0187,SKU017,C030,2025-12-22,10,Sea,2026-01-03,Late,Home,11,Maine,Wholesale
+O0188,SKU022,C026,2025-09-19,15,Air,2025-10-01,OnTime,Home,12,Maryland,Retail
+O0189,SKU010,C025,2025-10-17,13,Sea,2025-10-19,OnTime,Electronics,2,New Mexico,Wholesale
+O0190,SKU024,C003,2025-11-30,1,Ground,2025-12-03,OnTime,Clothing,3,Oregon,Wholesale
+O0191,SKU035,C004,2025-12-15,12,Sea,2025-12-16,OnTime,Electronics,1,North Carolina,Retail
+O0192,SKU048,C022,2025-10-27,19,Ground,2025-11-07,Late,Home,10,Oregon,Retail
+O0193,SKU041,C012,2025-09-17,8,Ground,2025-09-23,Late,Toys,4,Montana,Retail
+O0194,SKU002,C020,2026-01-11,11,Sea,2026-01-23,OnTime,Home,12,Pennsylvania,Retail
+O0195,SKU015,C021,2025-09-06,15,Sea,2025-09-17,OnTime,Home,11,Indiana,Retail
+O0196,SKU020,C021,2025-12-03,4,Air,2025-12-13,OnTime,Grocery,10,Indiana,Retail
+O0197,SKU003,C002,2025-11-06,16,Air,2025-11-08,Late,Electronics,1,Wyoming,Retail
+O0198,SKU007,C008,2026-01-05,5,Ground,2026-01-11,Late,Home,5,New Jersey,Retail
+O0199,SKU030,C012,2026-02-08,18,Ground,2026-02-12,Late,Grocery,3,Montana,Retail
+O0200,SKU038,C024,2025-09-29,14,Sea,2025-10-02,Late,Electronics,2,Ohio,Retail

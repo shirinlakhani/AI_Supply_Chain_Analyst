@@ -1,0 +1,12 @@
+You are a supply chain expert.
+Simulate scenario: {scenario}.
+For each order, predict:
+- ProjectedQuantity
+- PotentialStockout (yes/no)
+- SupplierImpact (delay risk)
+
+Return CSV with columns:
+OrderID, ProjectedQuantity, PotentialStockout, SupplierImpact
+
+Orders CSV snippet:
+{orders_csv}
