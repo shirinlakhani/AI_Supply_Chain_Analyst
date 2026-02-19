@@ -1,38 +1,63 @@
+# ---------------------------
 # AI / LLM / Vector Search
+# ---------------------------
 openai>=2.20.0
 langchain>=1.2.10
 vertexai>=1.43.0
 tiktoken>=0.12.0
 faiss-cpu>=1.13.2
+transformers>=5.2.0
+huggingface_hub>=1.14.1
+accelerate>=1.12.0
+torch>=2.0.0
+torchaudio>=2.10.0
+torchvision>=0.25.0
+safetensors>=0.7.0
 
+# ---------------------------
 # Web / API Framework
+# ---------------------------
 fastapi>=0.128.8
 uvicorn>=0.40.0
 httpx>=0.28.1
+click>=8.3.1
 
+# ---------------------------
 # Data Processing
+# ---------------------------
 numpy>=2.4.2
 pandas>=3.0.0
 scikit-learn>=1.8.0
 scipy>=1.17.0
 orjson>=3.11.7
+Faker>=40.4.0
 
+# ---------------------------
 # Environment / Config / Utilities
+# ---------------------------
 python-dotenv>=1.2.1
 requests>=2.32.5
 urllib3>=2.6.3
 certifi>=2026.1.4
 typing-extensions>=4.15.0
+joblib>=1.5.3
+rich>=14.3.2
 
+# ---------------------------
 # Dev / Testing / CI
+# ---------------------------
 pytest>=8.0.0
 pytest-asyncio>=0.21.0
 black>=24.3.0
 isort>=6.0.0
 mypy>=1.5.0
 
+# ---------------------------
 # Optional: PDF / Document Parsing for RAG
+# ---------------------------
 pypdf>=6.7.0
 
+# ---------------------------
 # Optional: Logging / Monitoring
+# ---------------------------
 loguru>=0.7.0
